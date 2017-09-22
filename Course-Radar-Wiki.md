@@ -1,12 +1,12 @@
 # Welcome to the CourseRadar wiki!
 
-## MVP
+## MVP :sparkles:
 An app that UB students can look over the information of UB courses and professors. Students can search a course by course number or professor name. For each course, the app displays some information that students may be interested in, such as project load, assignment difficulty, as well as student review on their professors. Students can also rate their professors on this app.
 
 ### User Story
 University students spend a lot of time googling the courses they are about to enroll in every semester, what they really care is basically who is teaching this course, and what the flavour this course gonna be. Our app provides the information that students care the most, helps students to make final enrollment decisions, and most importantly, let students have a preview of new courses and get prepared for them.
 
-## Add-on Features
+## Add-on Features :+1: 
 
 ### Syllabus Abstraction
 Extract informations from syllabus that students truly paying attention to. For instance, instructor’s office hour, required educational resources, schedule of quizzes and exams, does this course have pop-quiz, and grading schemes.
