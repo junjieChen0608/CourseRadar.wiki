@@ -86,7 +86,7 @@ a physical one.
 
 * Choose either of these two from the device list:
 
-![alt-text](https://firebasestorage.googleapis.com/v0/b/courseradar.appspot.com/o/OnBoardingDOC%2Fcreate_avd_3.jpg?alt=media&token=d4b4c7a8-654c-4b1f-8832-106643c3e809)
+    ![alt-text](https://firebasestorage.googleapis.com/v0/b/courseradar.appspot.com/o/OnBoardingDOC%2Fcreate_avd_3.jpg?alt=media&token=d4b4c7a8-654c-4b1f-8832-106643c3e809)
 
 ## Still have questions?
 Contact us by leaving issues on our Github! Or contact one of our team member that you cooperate with! Cheers :D
