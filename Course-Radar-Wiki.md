@@ -8,15 +8,15 @@ University students spend a lot of time googling the courses they are about to e
 
 ## Add-on Features :+1: 
 
-### Syllabus Abstraction
-Extract informations from syllabus that students truly paying attention to. For instance, instructor’s office hour, required educational resources, schedule of quizzes and exams, does this course have pop-quiz, and grading schemes.
+### Search suggestion and search history
+Implement the fully fledged Android searchable interface to support keyword suggestion, and search history.
 ### User Story
-Syllabus is the thing that greets students every time new semester begins, it usually consist of several pages. However, if you try to extract the contents that students read most carefully, chances are those contents will not make even one and a half page. By abstracting the syllabus, student can get the gist of syllabus by simply a glance.
+User nowadays are get used to smooth search experience, such as smart keyword suggestion, and show whatever they searched in the past, this add-on feature is mainly targeted to satisfy this need.
 
-### Recycle Educational Resource
-This app enables students to post their used textbook, lab equipments, or any other educational resource for sale.
+### My reviews
+Allow users to browse and modify their reviews, but user cannot delete them
 ### User Story
-The best way to deal with those textbooks and lab equipments students never gonna use again is to sell them, yes, come and sell them on our app, while earning some extra cash, you also helped your peer schoolmates to save some dollar.
+It is always good to have a chance to view all the reviews that I made. What is even better is that I have the chance to change the rating and comment that I made to certain instructors.
 
 ### Mentioned Me
 Notify the instructor once new rating to him/her is made.
