@@ -17,7 +17,7 @@ User nowadays are get used to smooth search experience, such as smart keyword su
 Allow users to browse and modify their reviews, but user cannot delete them
 ### User Story
 It is always good to have a chance to view all the reviews that I made. What is even better is that I have the chance to change the rating and comment that I made to certain instructors.
->
+
 ### Mentioned Me
 Notify the instructor once new rating to him/her is made.
 ### User Story
